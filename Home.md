@@ -33,36 +33,47 @@ In order to generate code with the best possible performance, a game template is
 - Triggers that belong to the respective map (if triggers are used)
 
 ### Screens:
+
 There are 3 mandatory screens: start screen, end screen and game over screen. All must be configured for a game. In the in-game screen you can define the position of score and life. Optionally, a footer can also be created
 
 ### Sounds:
+
 There are sound effects and music. Unlike bitmaps, sounds must always be defined for all supported platforms. For example, a WAV for the Amiga and an SNDH tune for the Atari ST
 
 ### EnemyTypes:
+
 The type class for enemies. Contains the bitmaps, animation and basic settings of an enemy
 
 ### Enemy:
+
 Can be created by right-clicking on the map. Each Enemy can be individually assigned a path and bullets.
 
 ### EnemyPath:
+
 Spline paths can be created with the path editor. 
 
 ### Player:
+
 Defines the player. Depending on the game tempate, different animation schemes can be used
 
 ### Pots:
+
 Can be attached to the player as an extra
 
 ### BulletTypes:
+
 Bullets can be defined here. These can be used for enemies as well as for the player
 
 ### Explosions:
+
 Defines all types of explosions
 
 ### Extras:
+
 Definition of different types of extras (extra lives, pots, etc.)
 
 ### Fonts:
+
 8*8 or 16*16 pixel fonts can be defined. One font is mandatory
 
 
