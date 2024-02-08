@@ -15,7 +15,7 @@ In order to generate code with the best possible performance, a game template is
 - Horizontal Jump&Run: Alpha Test Version (Atari ST only)
 
 
-Alpa Release 0.9, Known Issues:
+## Alpa Release 0.9, Known Issues:
 - Sometimes crashes at the end of the level 
 - Atari ST:
 - Score/Life in the footer, cause problems with 8 pixel font
@@ -23,46 +23,46 @@ Alpa Release 0.9, Known Issues:
 - Sound "hangs" sometimes
 
 
-How To:
+## How To:
 
-Settings:
+### Settings:
 - Basic settings
 
-Levels:
+### Levels:
 - Level maps
 - Triggers that belong to the respective map (if triggers are used)
 
-Screens:
+### Screens:
 There are 3 mandatory screens: start screen, end screen and game over screen. All must be configured for a game. In the in-game screen you can define the position of score and life. Optionally, a footer can also be created
 
-Sounds:
+### Sounds:
 There are sound effects and music. Unlike bitmaps, sounds must always be defined for all supported platforms. For example, a WAV for the Amiga and an SNDH tune for the Atari ST
 
-EnemyTypes:
+### EnemyTypes:
 The type class for enemies. Contains the bitmaps, animation and basic settings of an enemy
 
-Enemy:
+### Enemy:
 Can be created by right-clicking on the map. Each Enemy can be individually assigned a path and bullets.
 
-EnemyPath:
+### EnemyPath:
 Spline paths can be created with the path editor. 
 
-Player:
+### Player:
 Defines the player. Depending on the game tempate, different animation schemes can be used
 
-Pots:
+### Pots:
 Can be attached to the player as an extra
 
-BulletTypes:
+### BulletTypes:
 Bullets can be defined here. These can be used for enemies as well as for the player
 
-Explosions:
+### Explosions:
 Defines all types of explosions
 
-Extras:
+### Extras:
 Definition of different types of extras (extra lives, pots, etc.)
 
-Fonts:
+### Fonts:
 8*8 or 16*16 pixel fonts can be defined. One font is mandatory
 
 
