@@ -26,3 +26,11 @@ The Map and Tiles are shown in the Editor:
 
 ![editor_mapImport](https://github.com/Iceman1975/16BitStudio/assets/6102969/5bc363f2-86dc-44ff-a840-d2b2167eb0b8)
 
+As the map is 2560 pixels larger than the uploaded image, you can use copy&paste to fill the lower part. Hold down the left mouse button, select an area and copy it using Control+C:
+
+![copy](https://github.com/Iceman1975/16BitStudio/assets/6102969/324d1810-8a51-4649-9e1b-bebadd1be9dd)
+
+
+Then click on a tile where you want to copy the area and press Control+V:
+
+![paste](https://github.com/Iceman1975/16BitStudio/assets/6102969/b6780d1b-3765-4486-90fd-8606f3ea6d02)
