@@ -6,9 +6,14 @@ The idea of HAM is that there are 16 basic colours from which all others are der
 
 After starting, select the HAM template:
 
+![StartHam](https://github.com/Iceman1975/16BitStudio/assets/6102969/561a9c07-798a-470d-8392-5862b2830693)
+
 
 
 The width is fixed at 320 pixels and cannot be changed. I set the height to 2560 (10 screens). Now you have to upload a map with a width of 320 pixels. The height can theoretically be arbitrary. Of course, the memory of the Amiga is finite, so there is a natural limit here. I have used the map from Air Gallet Japan (89 colours):
+
+![japan](https://github.com/Iceman1975/16BitStudio/assets/6102969/ca51edff-4468-404f-af6b-cccf0d4bfdce)
+
 
 The following happens when you click on new project:
 - the map is cut into 32*32 tiles 
@@ -16,5 +21,8 @@ The following happens when you click on new project:
 - the HAM converter now creates a HAM image
 - as all tiles are positioned one below the other, each tile starts with a base colour and can later be positioned anywhere in the grid 
 
+The Map and Tiles are shown in the Editor:
 
+
+![editor_mapImport](https://github.com/Iceman1975/16BitStudio/assets/6102969/5bc363f2-86dc-44ff-a840-d2b2167eb0b8)
 
