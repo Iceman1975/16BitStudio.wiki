@@ -13,6 +13,7 @@ The width must be divisible by 16. The height is flexible. The image must use th
 
 ![reduceColors](https://github.com/Iceman1975/16BitStudio/assets/6102969/7bf7870f-c8f3-43d2-ba14-50afbd7d7c77)
 
+
 The animation must now be specified. You can choose whether it simply repeats from the first frame to the last (DEFAULT), always runs from the beginning to the end and back again (DEFAUL AND BACK) or runs backwards (and repeats) (BACK).
 The animation speed indicates the speed in frames.
 
@@ -27,3 +28,17 @@ Once created, the EnemyType now appears on the left-hand side of the tree. If yo
 ![bobtypeDetails](https://github.com/Iceman1975/16BitStudio/assets/6102969/0874a1ba-5c14-4222-905b-8f8f117cf918)
 
 You could adapt the collider (default is the entire image), select an explosion animation, add damgae points (if player/enemy collision is activated) or you could add a behaviour script. 
+
+## Special Case HAM Bobs
+
+It is possible to create so-called HAM bobs in the special Amiga HAM templates. There are no color restrictions, but the background must be defined. In general, HAM bobs always have a size of 32*32 pixels analogous to the size of the HAM tiles. Instead of “Reduce/Map Color”, a button appears here to select a tile which serves as the background for all animation phases. This selection of a tile is mandatory. 
+
+## Sprite Type
+
+As already mentioned above, it is also possible to use sprites for the representation of enemies. These are only displayed on the screen using the Amiga's hardware. However, there is no special sprite implementation for the Atari ST and Sega. The display is analogue to Bobs. On the Amiga, however, sprites can be displayed much faster on the screen. Also, the screen does not have to be ‘repaired’ after each display, which saves additional computing time. 
+
+Creation is relatively analogue to the bob types. However, there are more restrictions. The width is limited to 16 pixels. Sprites always use the 2 palette (which only differs for pure Amiga templates). 
+
+![SpriteEnemyType](https://github.com/Iceman1975/16BitStudio/assets/6102969/d0b867a6-b69e-4900-a68c-a930f0e4cc17)
+
+**Important** All SpriteTypes use the same Sprite Channels (6,7), which means that all Enemies of the Sprite Type must not overlap vertically!
